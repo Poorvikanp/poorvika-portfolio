@@ -233,17 +233,17 @@ function App() {
       </div>
 
       <div className="mt-14 flex items-center gap-5">
-        <a href="https://github.com/" target="_blank" rel="noreferrer"
+        <a href="https://github.com/Poorvikanp" target="_blank" rel="noreferrer"
           aria-label="GitHub" className="text-slate-400 transition hover:text-white">
           <FaGithub size={23} />
         </a>
 
-        <a href="https://linkedin.com/" target="_blank" rel="noreferrer"
+        <a href="https://linkedin.com/in/poorvikanp2917/" target="_blank" rel="noreferrer"
           aria-label="LinkedIn" className="text-slate-400 transition hover:text-blue-400">
           <FaLinkedin size={23} />
         </a>
 
-        <a href="mailto:your-email@example.com"
+        <a href="mailto:your-poorvikanp245@gmail.com"
           aria-label="Email" className="text-slate-400 transition hover:text-violet-300">
           <Mail size={22} />
         </a>
